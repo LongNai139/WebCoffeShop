@@ -1,0 +1,16 @@
+{
+    "name": "group10/quan-ly-coffee-shop",
+    "description": "",
+    "autoload": {
+        "psr-4": {
+            "Group10\\QuanLyCoffeeShop\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": ""
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
